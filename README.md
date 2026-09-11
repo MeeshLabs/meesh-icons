@@ -1,4 +1,4 @@
-# @opusx/icons
+# @meesh/icons
 
 A comprehensive collection of SVG icons for Vue 3 applications, built with TypeScript and Vite. Each icon is optimized for Vue 3 and supports customization through props.
 
@@ -19,7 +19,7 @@ Place the new sprite.svg inside the public as named as icons.svg and run `npm ru
 ## Installation
 
 ```bash
-npm install @opusx/icons
+npm install @meesh/icons
 ```
 
 ## Usage
@@ -33,7 +33,7 @@ npm install @opusx/icons
 </template>
 
 <script setup lang="ts">
-import { ActivityIcon, UserIcon } from '@opusx/icons';
+import { ActivityIcon, UserIcon } from '@meesh/icons';
 </script>
 
 <style scoped>
@@ -64,7 +64,7 @@ Each icon component accepts the following props:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/opusx/icons.git
+git clone https://github.com/meesh/icons.git
 cd icons
 ```
 
@@ -89,7 +89,7 @@ npm link
 2. In your test project, link to the icons package:
 ```bash
 cd /path/to/your-project
-npm link @opusx/icons
+npm link @meesh/icons
 ```
 
 3. Import and use the icons in your project:
@@ -99,7 +99,7 @@ npm link @opusx/icons
 </template>
 
 <script setup lang="ts">
-import { ActivityIcon } from '@opusx/icons';
+import { ActivityIcon } from '@meesh/icons';
 </script>
 ```
 
@@ -113,7 +113,7 @@ Changes will be immediately reflected in your test project.
 5. To unlink when done testing:
 ```bash
 # In your test project
-npm unlink @opusx/icons
+npm unlink @meesh/icons
 
 # In the icons package
 npm unlink
