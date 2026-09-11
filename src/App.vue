@@ -4,7 +4,7 @@ import Activity from './components/Activity.vue'
 import LinkBroken02 from './components/LinkBroken02.vue';
 import Share05 from './components/Share05.vue';
 import Download04 from './components/Download04.vue';
-import DownloadMeesh01 from './components/DownloadMeesh01.vue';
+import DownloadCloud01 from './components/DownloadCloud01.vue';
 </script>
 
 <template>
@@ -14,7 +14,7 @@ import DownloadMeesh01 from './components/DownloadMeesh01.vue';
     <LinkBroken02   class="logo" />
     <Share05  class="logo"  />
     <Download04  class="logo"  />
-    <DownloadMeesh01  class="logo"  />
+    <DownloadCloud01  class="logo"  />
   </div>
 </template>
 
