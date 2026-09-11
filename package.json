@@ -1,0 +1,58 @@
+{
+  "name": "@opusx/icons",
+  "version": "1.0.1",
+  "description": "A collection of SVG icons for Vue applications.",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "./dist/index.es.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.es.js",
+      "require": "./dist/index.umd.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "echo \"No test specified\" && exit 0",
+    "lint": "echo \"No lint specified\" && exit 0",
+    "preversion": "npm run lint",
+    "version": "npm run format && git add -A src",
+    "postversion": "git push && git push --tags",
+    "dev": "vite",
+    "clean": "rm -rf dist",
+    "build": "npm run clean && vue-tsc -b && npm run generate-icons && vite build && npm run generate-package && npm run generate-types && find dist -name '*.svg' -type f -delete",
+    "preview": "vite preview",
+    "generate-icons": "node scripts/generateComponents.js",
+    "generate-package": "node scripts/generatePackageJson.js",
+    "generate-page": "node scripts/generatePage.js",
+    "generate": "npm run generate-icons && npm run generate-package",
+    "generate-types": "vue-tsc --declaration --outDir dist src/index.ts src/components/*.vue",
+    "generate-index-types": "tsc --declaration --emitDeclarationOnly --outDir dist src/index.ts"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^28.0.2",
+    "@rollup/plugin-node-resolve": "^16.0.0",
+    "@types/node": "^22.13.4",
+    "@vue/compiler-sfc": "^3.5.13",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.1",
+    "vue-tsc": "^2.1.10"
+  },
+  "keywords": [
+    "vue",
+    "icons",
+    "svg"
+  ],
+  "author": "Yoosuf",
+  "license": "MIT"
+}
